@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2025 Johns Hopkins University
+
 include <BOSL2/std.scad>
 
 // Adjust this angle as desired!

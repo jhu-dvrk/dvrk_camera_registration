@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2024 Johns Hopkins University
+
 from distutils.core import setup
 from catkin_pkg.python_setup import generate_distutils_setup
 

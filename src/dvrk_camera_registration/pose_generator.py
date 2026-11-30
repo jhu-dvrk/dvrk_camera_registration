@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2022-2024 Johns Hopkins University
+
 import numpy as np
 import scipy
 from numpy.random import default_rng

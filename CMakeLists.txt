@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2024-2026 Johns Hopkins University
+
 cmake_minimum_required (VERSION 3.16)
 project (dvrk_camera_registration VERSION 1.1.0)
 
@@ -12,6 +15,9 @@ if (catkin_FOUND)
   catkin_python_setup ()
   catkin_package ()
 
+  install (FILES LICENSE
+    DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION})
+
 else (catkin_FOUND)
 
   # look for ROS2
@@ -24,6 +30,9 @@ else (catkin_FOUND)
     file (GLOB dvrk_SCRIPTS scripts/*.py)
     install (PROGRAMS ${dvrk_SCRIPTS}
       DESTINATION lib/${PROJECT_NAME})
+    install (FILES LICENSE
+      DESTINATION share/${PROJECT_NAME})
+
     ament_package ()
   endif (ament_cmake_FOUND)
 
